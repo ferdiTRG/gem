@@ -1,0 +1,27 @@
+{
+	"$schema": "node_modules/wrangler/config-schema.json",
+	"name": "ncg-payment-backend",
+	"main": "src/index.js",
+	"compatibility_date": "2026-01-01",
+	"vars": {
+		// Mode Midtrans: "sandbox" (default untuk tugas ini) atau "production"
+		"MIDTRANS_ENV": "sandbox",
+		// Origin aktual game WebGL di itch.io adalah CDN iframe https://html-classic.itch.zone (dan https://html.itch.zone / *.itch.zone),
+		// bukan halaman profil https://<user>.itch.io. Daftar ini bisa diubah kapan saja tanpa ubah kode.
+		"ALLOWED_ORIGINS": "https://html-classic.itch.zone,https://html.itch.zone,https://*.itch.zone,http://localhost:8000,http://127.0.0.1:8000"
+	},
+	"d1_databases": [
+		{
+			"binding": "DB",
+			"database_name": "ncg-payments-db",
+			// Ganti setelah menjalankan: npx wrangler d1 create ncg-payments-db
+			"database_id": "5b3e5fc8-5b1b-45eb-aafe-0de2532171b4"
+		},
+		{
+			"binding": "ncg_payments_db",
+			"database_name": "ncg-payments-db",
+			"database_id": "5b3e5fc8-5b1b-45eb-aafe-0de2532171b4",
+			"remote": true
+		}
+	]
+}

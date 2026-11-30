@@ -55,3 +55,17 @@ Desktop.ini
 # Local save/prototype runtime data
 /save.json
 /done_demo/save.json
+
+unity_greybox/Library/
+unity_greybox/Temp/
+unity_greybox/Obj/
+unity_greybox/Logs/
+unity_greybox/UserSettings/
+.vs/
+node_modules/
+.wrangler/
+.dev.vars
+.env
+*REPORT*.md
+
+unity_greybox/GDD*

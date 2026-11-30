@@ -1,0 +1,17 @@
+{
+  "name": "ncg-payment-backend",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Cloudflare Workers + D1 payment backend for Ngawi Card Game (Midtrans Sandbox, no Express)",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "db:init:local": "wrangler d1 execute ncg-payments-db --local --file=./schema.sql",
+    "db:init:remote": "wrangler d1 execute ncg-payments-db --remote --file=./schema.sql",
+    "test": "node --test test/worker.test.mjs"
+  },
+  "devDependencies": {
+    "wrangler": "^4.0.0"
+  }
+}

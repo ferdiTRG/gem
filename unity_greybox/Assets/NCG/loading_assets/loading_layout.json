@@ -1,0 +1,130 @@
+{
+  "base_size": [
+    320,
+    200
+  ],
+  "note": "Semua koordinat pixel native. Layer parallax tileable horizontal.",
+  "layers": [
+    {
+      "file": "layers/layer0_sky.png",
+      "size": [
+        320,
+        200
+      ],
+      "y": 0,
+      "speed": 0,
+      "note": "statis"
+    },
+    {
+      "file": "layers/layer1_clouds.png",
+      "size": [
+        640,
+        80
+      ],
+      "y": 10,
+      "speed": 0.5
+    },
+    {
+      "file": "layers/layer2_city.png",
+      "size": [
+        640,
+        70
+      ],
+      "y": 58,
+      "speed": 1
+    },
+    {
+      "file": "layers/layer3_campus.png",
+      "size": [
+        640,
+        100
+      ],
+      "y": 20,
+      "speed": 2
+    },
+    {
+      "file": "layers/layer4_ground.png",
+      "size": [
+        640,
+        80
+      ],
+      "y": 120,
+      "speed": 4
+    }
+  ],
+  "van": {
+    "file": "van_drive.png",
+    "frame": [
+      76,
+      44
+    ],
+    "frames": 4,
+    "fps": 10,
+    "pos": [
+      122,
+      129
+    ]
+  },
+  "smoke": {
+    "file": "van_smoke.png",
+    "frame": [
+      12,
+      12
+    ],
+    "frames": 4,
+    "pos": [
+      112,
+      150
+    ]
+  },
+  "logo": {
+    "file": "logo.png",
+    "size": [
+      192,
+      72
+    ],
+    "pos": [
+      64,
+      8
+    ]
+  },
+  "bar": {
+    "frame": "bar_frame_9slice.png",
+    "border": 4,
+    "size": [
+      200,
+      14
+    ],
+    "pos": [
+      60,
+      184
+    ],
+    "fill_tile": "bar_fill.png",
+    "fill_frame": [
+      16,
+      8
+    ],
+    "fill_frames": 4,
+    "fill_origin": [
+      63,
+      187
+    ],
+    "marker": "bar_van_marker.png"
+  },
+  "text": {
+    "loading": "text_loading.png",
+    "loading_frames": 4,
+    "tap": "text_tap_to_start.png",
+    "tap_frames": 2,
+    "pos_y": 171
+  },
+  "card_spinner": {
+    "file": "card_flip.png",
+    "frame": [
+      24,
+      34
+    ],
+    "frames": 6,
+    "fps": 10
+  }
+}

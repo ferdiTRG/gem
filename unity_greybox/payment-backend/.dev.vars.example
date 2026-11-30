@@ -1,0 +1,7 @@
+# Salin file ini menjadi .dev.vars untuk testing lokal (`npx wrangler dev`).
+# JANGAN PERNAH commit file .dev.vars ke Git.
+# Untuk production/staging di Cloudflare, gunakan:
+#   npx wrangler secret put MIDTRANS_SERVER_KEY
+MIDTRANS_SERVER_KEY=
+# Opsional: jika akun Midtrans menggunakan Signature Secret Key terpisah dari Server Key:
+# MIDTRANS_SIGNATURE_KEY=

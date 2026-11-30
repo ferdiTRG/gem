@@ -1,0 +1,101 @@
+{
+  "note": "Isi bundel di sini hanya contoh (placeholder), sesuaikan dengan ekonomi game kamu. Harga dalam Rupiah.",
+  "panel_size": [
+    80,
+    144
+  ],
+  "hero": {
+    "frame": [
+      64,
+      64
+    ],
+    "frames": 4,
+    "pos_in_panel": [
+      8,
+      19
+    ]
+  },
+  "rows": [
+    {
+      "icon": "cash",
+      "icon_pos": [
+        10,
+        87
+      ],
+      "text_pos": [
+        26,
+        90
+      ]
+    },
+    {
+      "icon": "fragment",
+      "icon_pos": [
+        10,
+        100
+      ],
+      "text_pos": [
+        26,
+        103
+      ]
+    },
+    {
+      "icon": "rongawi_card",
+      "icon_pos": [
+        10,
+        113
+      ],
+      "text_pos": [
+        26,
+        116
+      ]
+    }
+  ],
+  "button": {
+    "size": [
+      66,
+      15
+    ],
+    "pos_in_panel": [
+      7,
+      125
+    ]
+  },
+  "bundles": [
+    {
+      "id": "mini",
+      "price_idr": 18000,
+      "price_label": "Rp 18.000",
+      "panel": "bundle_panel_mini.png",
+      "hero": "hero_mini_idle.png",
+      "sample_contents": {
+        "cash": "Rp 50.000",
+        "fragments": 100,
+        "rongawi_secret_cards": 1
+      }
+    },
+    {
+      "id": "mega",
+      "price_idr": 34000,
+      "price_label": "Rp 34.000",
+      "panel": "bundle_panel_mega.png",
+      "hero": "hero_mega_idle.png",
+      "sample_contents": {
+        "cash": "Rp 150.000",
+        "fragments": 300,
+        "rongawi_secret_cards": 3
+      }
+    },
+    {
+      "id": "ultra",
+      "price_idr": 54000,
+      "price_label": "Rp 54.000",
+      "panel": "bundle_panel_ultra.png",
+      "hero": "hero_ultra_idle.png",
+      "sample_contents": {
+        "cash": "Rp 400.000",
+        "fragments": 800,
+        "rongawi_secret_cards": 8
+      }
+    }
+  ]
+}

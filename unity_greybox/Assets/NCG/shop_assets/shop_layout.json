@@ -1,0 +1,133 @@
+{
+  "scene_size": [
+    320,
+    216
+  ],
+  "note": "Koordinat dalam pixel native (belum di-scale). Gambar teks harga sendiri di text_area pada shop_bg_empty.png.",
+  "pack_sheet": {
+    "frame": [
+      32,
+      48
+    ],
+    "frames": 8,
+    "note": "frame 0 dan 7 polos, kilau lewat di antaranya"
+  },
+  "slots": [
+    {
+      "id": "starter_campus_origin",
+      "name": "Starter Pack: Campus Origin",
+      "kind": "pack",
+      "price": 250,
+      "x": 48,
+      "y": 40,
+      "w": 32,
+      "h": 48,
+      "shelf": 1,
+      "tag": {
+        "x": 47,
+        "y": 91,
+        "w": 34,
+        "h": 11
+      },
+      "text_area": {
+        "x": 50,
+        "y": 94,
+        "w": 28,
+        "h": 5
+      }
+    },
+    {
+      "id": "expansion_lab_vol1",
+      "name": "Expansion Pack: Lab Expansion Vol 1",
+      "kind": "pack",
+      "price": 750,
+      "x": 144,
+      "y": 40,
+      "w": 32,
+      "h": 48,
+      "shelf": 1,
+      "tag": {
+        "x": 143,
+        "y": 91,
+        "w": 34,
+        "h": 11
+      },
+      "text_area": {
+        "x": 146,
+        "y": 94,
+        "w": 28,
+        "h": 5
+      }
+    },
+    {
+      "id": "ultimate_rongawi_secret",
+      "name": "Ultimate Pack: Rongawi Limited Secret",
+      "kind": "pack",
+      "price": 2000,
+      "x": 240,
+      "y": 40,
+      "w": 32,
+      "h": 48,
+      "shelf": 1,
+      "tag": {
+        "x": 239,
+        "y": 91,
+        "w": 34,
+        "h": 11
+      },
+      "text_area": {
+        "x": 242,
+        "y": 94,
+        "w": 28,
+        "h": 5
+      }
+    },
+    {
+      "id": "merch",
+      "name": "Merchandise: Figure Collection",
+      "kind": "merch",
+      "price": 2000,
+      "x": 64,
+      "y": 106,
+      "w": 64,
+      "h": 50,
+      "shelf": 2,
+      "tag": {
+        "x": 79,
+        "y": 159,
+        "w": 34,
+        "h": 11
+      },
+      "text_area": {
+        "x": 82,
+        "y": 162,
+        "w": 28,
+        "h": 5
+      }
+    },
+    {
+      "id": "free_craft",
+      "name": "Craft Free Pack",
+      "kind": "craft",
+      "price": null,
+      "fragments": 10,
+      "x": 208,
+      "y": 108,
+      "w": 32,
+      "h": 48,
+      "shelf": 2,
+      "tag": {
+        "x": 207,
+        "y": 159,
+        "w": 34,
+        "h": 11
+      },
+      "text_area": {
+        "x": 210,
+        "y": 162,
+        "w": 28,
+        "h": 5
+      }
+    }
+  ]
+}

@@ -1,0 +1,137 @@
+[
+  {
+    "id": 1,
+    "name": "Gerbang Utama",
+    "set": 1,
+    "rarity": "common",
+    "atk": 300,
+    "defense": 200,
+    "element": "earth"
+  },
+  {
+    "id": 2,
+    "name": "Kantin-chan",
+    "set": 1,
+    "rarity": "common",
+    "atk": 250,
+    "defense": 250,
+    "element": "fire"
+  },
+  {
+    "id": 3,
+    "name": "Perpustakaan",
+    "set": 1,
+    "rarity": "common",
+    "atk": 200,
+    "defense": 350,
+    "element": "water"
+  },
+  {
+    "id": 4,
+    "name": "Parkiran-chan",
+    "set": 1,
+    "rarity": "rare",
+    "atk": 500,
+    "defense": 300,
+    "element": "electric"
+  },
+  {
+    "id": 5,
+    "name": "Aula Megah",
+    "set": 1,
+    "rarity": "rare",
+    "atk": 450,
+    "defense": 450,
+    "element": "fire"
+  },
+  {
+    "id": 6,
+    "name": "Lab Komputer",
+    "set": 2,
+    "rarity": "common",
+    "atk": 400,
+    "defense": 300,
+    "element": "electric"
+  },
+  {
+    "id": 7,
+    "name": "Lab Fisika",
+    "set": 2,
+    "rarity": "rare",
+    "atk": 650,
+    "defense": 400,
+    "element": "water"
+  },
+  {
+    "id": 8,
+    "name": "Server Room",
+    "set": 2,
+    "rarity": "rare",
+    "atk": 700,
+    "defense": 500,
+    "element": "electric"
+  },
+  {
+    "id": 9,
+    "name": "Wi-Fi Router",
+    "set": 2,
+    "rarity": "super_rare",
+    "atk": 900,
+    "defense": 600,
+    "element": "electric"
+  },
+  {
+    "id": 10,
+    "name": "Proyektor-chan",
+    "set": 2,
+    "rarity": "super_rare",
+    "atk": 1000,
+    "defense": 550,
+    "element": "fire"
+  },
+  {
+    "id": 11,
+    "name": "Gedung Kuliah",
+    "set": 3,
+    "rarity": "rare",
+    "atk": 800,
+    "defense": 700,
+    "element": "earth"
+  },
+  {
+    "id": 12,
+    "name": "Gedung Informatika",
+    "set": 3,
+    "rarity": "super_rare",
+    "atk": 1400,
+    "defense": 900,
+    "element": "electric"
+  },
+  {
+    "id": 13,
+    "name": "Menara Kampus",
+    "set": 3,
+    "rarity": "super_rare",
+    "atk": 1500,
+    "defense": 1100,
+    "element": "water"
+  },
+  {
+    "id": 14,
+    "name": "Rektorat-chan",
+    "set": 3,
+    "rarity": "ultra_rare",
+    "atk": 3000,
+    "defense": 2000,
+    "element": "fire"
+  },
+  {
+    "id": 15,
+    "name": "Ruang Dosen ACC",
+    "set": 3,
+    "rarity": "secret_rare",
+    "atk": 3500,
+    "defense": 2500,
+    "element": "earth"
+  }
+]

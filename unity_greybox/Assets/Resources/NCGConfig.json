@@ -1,0 +1,52 @@
+{
+  "stage2Money": 1000000,
+  "stage3RequiredSuperRares": 2,
+  "tapBaseValue": 10,
+  "tapUpgradeBaseCost": 100,
+  "vanBaseCost": 1000,
+  "vanRpsPerLevel": 12,
+  "deckSize": 15,
+  "playerDuelLp": 4000,
+  "tradeMinSeconds": 30,
+  "tradeMaxSeconds": 60,
+  "tradeExpirySeconds": 15,
+  "fragmentDropChance": 0.2,
+  "fragmentCraftCost": 10,
+  "duelRules": {
+    "startingHand": 5,
+    "handLimit": 7,
+    "fieldSlots": 3,
+    "synergyBonus": 100,
+    "maxSynergyBonus": 300,
+    "skipPlayerDrawOnTurnOne": true,
+    "cannotAttackOnPlayTurn": true,
+    "destroyTargetOnPositive": true,
+    "destroyAttackerOnBounce": false,
+    "targetOnlyDefense": true
+  },
+  "cards": [
+    {"id":"gate","displayName":"Gerbang Kampus","rarity":"Common","atk":90,"defense":80,"synergy":"Campus"},
+    {"id":"kantin","displayName":"Kantin Senja","rarity":"Common","atk":100,"defense":95,"synergy":"Campus"},
+    {"id":"lab","displayName":"Lab Eksperimen","rarity":"Rare","atk":150,"defense":120,"synergy":"Science"},
+    {"id":"wifi","displayName":"Wi-Fi Fakultas","rarity":"Rare","atk":125,"defense":145,"synergy":"Science"},
+    {"id":"perpus","displayName":"Perpustakaan-chan","rarity":"Super Rare","atk":210,"defense":190,"synergy":"Campus"},
+    {"id":"server","displayName":"Server Abadi","rarity":"Super Rare","atk":235,"defense":180,"synergy":"Science"},
+    {"id":"rektorat","displayName":"Rektorat-chan","rarity":"Ultra Rare","atk":300,"defense":260,"synergy":"Campus"},
+    {"id":"acc","displayName":"The Last ACC","rarity":"Secret Rare","atk":420,"defense":380,"synergy":"Legend"}
+  ],
+  "packs": [
+    {"id":"starter","name":"Campus Origin","cost":250,"weights":[70,20,8,2,0]},
+    {"id":"expansion","name":"Lab Expansion Vol 1","cost":750,"weights":[60,25,10,4,1]},
+    {"id":"ultimate","name":"Rongawi Limited Secret","cost":2000,"weights":[60,25,10,4,1]}
+  ],
+  "bosses": [
+    {"id":"tengkulak","name":"Tengkulak Kartu Lokal","stageRequired":2,"lp":3000,"attack":800,"defense":650,"reward":1500,"portrait":"portrait_tengkulak_kartu_lokal","triggersStage3Check":true,"unlocksStage":0,"unlocksEnding":false,"unlocksSecretStage":false},
+    {"id":"suki","name":"Suki Liar","stageRequired":3,"lp":4000,"attack":1250,"defense":1000,"reward":4000,"portrait":"portrait_suki_liar","triggersStage3Check":false,"unlocksStage":4,"unlocksEnding":true,"unlocksSecretStage":true},
+    {"id":"last_acc","name":"Dosen Pembimbing The Last ACC","stageRequired":4,"lp":5000,"attack":1650,"defense":1450,"reward":7500,"portrait":"portrait_dosen_the_last_acc","triggersStage3Check":false,"unlocksStage":0,"unlocksEnding":true,"unlocksSecretStage":true}
+  ],
+  "bundles": [
+    {"id":"mini","name":"MINI BUNDLE","priceLabel":"Rp 18.000","priceIdr":18000,"panelSprite":"bundle_panel_mini","heroSheet":"hero_mini_idle","badgeSprite":"","badgeW":0,"badgeH":0,"coins":50000,"fragments":100,"bonusPackId":"ultimate","bonusPackCount":1},
+    {"id":"mega","name":"MEGA BUNDLE","priceLabel":"Rp 34.000","priceIdr":34000,"panelSprite":"bundle_panel_mega","heroSheet":"hero_mega_idle","badgeSprite":"badge_popular","badgeW":33,"badgeH":9,"coins":150000,"fragments":300,"bonusPackId":"ultimate","bonusPackCount":3},
+    {"id":"ultra","name":"ULTRA BUNDLE","priceLabel":"Rp 54.000","priceIdr":54000,"panelSprite":"bundle_panel_ultra","heroSheet":"hero_ultra_idle","badgeSprite":"badge_best_value","badgeW":44,"badgeH":9,"coins":400000,"fragments":800,"bonusPackId":"ultimate","bonusPackCount":8}
+  ]
+}

@@ -1,0 +1,66 @@
+[
+  {
+    "id": 1,
+    "name": "Gerbang Kampus",
+    "rarity": "common",
+    "atk": 90,
+    "defense": 80,
+    "synergy": "Campus"
+  },
+  {
+    "id": 2,
+    "name": "Kantin Senja",
+    "rarity": "common",
+    "atk": 100,
+    "defense": 95,
+    "synergy": "Campus"
+  },
+  {
+    "id": 3,
+    "name": "Lab Eksperimen",
+    "rarity": "rare",
+    "atk": 150,
+    "defense": 120,
+    "synergy": "Science"
+  },
+  {
+    "id": 4,
+    "name": "Wi-Fi Fakultas",
+    "rarity": "rare",
+    "atk": 125,
+    "defense": 145,
+    "synergy": "Science"
+  },
+  {
+    "id": 5,
+    "name": "Perpustakaan-chan",
+    "rarity": "super_rare",
+    "atk": 210,
+    "defense": 190,
+    "synergy": "Campus"
+  },
+  {
+    "id": 6,
+    "name": "Server Abadi",
+    "rarity": "super_rare",
+    "atk": 235,
+    "defense": 180,
+    "synergy": "Science"
+  },
+  {
+    "id": 7,
+    "name": "Rektorat-chan",
+    "rarity": "ultra_rare",
+    "atk": 300,
+    "defense": 260,
+    "synergy": "Campus"
+  },
+  {
+    "id": 8,
+    "name": "The Last ACC",
+    "rarity": "secret_rare",
+    "atk": 420,
+    "defense": 380,
+    "synergy": "Legend"
+  }
+]
